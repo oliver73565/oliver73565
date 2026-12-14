@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Oliver Kimutai 👋
 
-<!--
-**oliver73565/oliver73565** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring software developer based in Doha, Qatar.
 
-Here are some ideas to get you started:
+## About Me
+- 🌱 Currently learning JavaScript, GitHub, and AI tools
+- 💻 Building web projects and improving every day
+- 🤝 Open to collaboration and learning from other developers
+- 📍 Doha, Qatar
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- JavaScript
+- HTML & CSS
+- Git & GitHub
+- AI tools for development
+
+## Goals
+- Build real web projects
+- Contribute to team projects
+- Grow into a professional software developer
